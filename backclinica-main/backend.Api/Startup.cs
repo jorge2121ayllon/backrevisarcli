@@ -63,7 +63,7 @@ namespace backend.Api
             services.Configure<PaginationOptions>(Configuration.GetSection("Pagination"));
             services.Configure<PasswordOptions>(Configuration.GetSection("PasswordOptions"));
             //conexion 
-            services.AddDbContext<InversionContext>(options => options.UseSqlServer(Configuration.GetConnectionString("ConexionServidor")));
+            services.AddDbContext<InversionContext>(options => options.UseSqlServer(Configuration.GetConnectionString("Conexion1")));
 
 
             ////dependencias
